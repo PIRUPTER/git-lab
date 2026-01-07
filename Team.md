@@ -12,7 +12,7 @@ Please enter your `first-name` in the list below:
 05. Jeremie
 06. C. Nathan
 07. Gabriel (@Gabs2Sou)
-08. D. Y.
+08. Yannic (@PIRUPTER)
 09. Diogo F. (diogodafebre)
 10. Gasser Basile
 11. G. P.
